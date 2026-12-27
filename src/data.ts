@@ -23,7 +23,7 @@ export const data = {
     github: "https://github.com/fenestbuc",
     linkedin: "https://www.linkedin.com/in/fenestbuc/",
     substack: "https://kubarlabs.substack.com",
-    email: "vaibhav@kubar.tech",
+    email: "outreach@kubar.tech",
   },
   essays: [
     {
